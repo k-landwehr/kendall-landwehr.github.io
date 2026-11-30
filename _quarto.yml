@@ -1,13 +1,25 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "kendall-landwehr.github.io"
-  navbar:
+  title: "Kendall Landwehr"
+navbar:
     left:
       - href: index.qmd
         text: Home
       - about.qmd
+      - quarto-lesson.qmd
+image: profile.photo.jpeg
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  links:
+    - text: LinkedIn
+      href: www.linkedin.com/in/kendall-landwehr
+    - text: Email
+      href: kendall.landwehr@colostate.edu
 
 format:
   html:

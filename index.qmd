@@ -1,11 +1,4 @@
 ---
-title: "kendall-landwehr.github.io"
+title: "Kendall Landwehr"
 ---
 
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
