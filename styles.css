@@ -1,36 +1,38 @@
 
+
 /* Adjust About page column proportions */
 .about-entity {
   flex: 0 0 35%;
   max-width: 35%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
 }
 
 .about-contents {
   flex: 0 0 65%;
   max-width: 65%;
 }
+
 h3 {
   color: #315C4C;
 }
+
+h5 {
+  color: #527F99;
+}
+
+/* Project information boxes */
 .project-info {
   background-color: #EEF3F6;
   border-left: 4px solid #527F99;
   padding: 12px 16px;
   border-radius: 4px;
 }
+
 .project-info p {
   margin-bottom: 0;
 }
-
-.project-info p:last-child {
-  margin-bottom: 0;
-}
-
-/* css styles */
-h5 {
-  color: #527F99;
-}
-
 
 /* Website links */
 a {
@@ -47,3 +49,39 @@ a:hover {
   padding: 18px 22px;
   border-radius: 5px;
 }
+
+/* Interest tags */
+.interest-tag {
+  display: inline-block;
+  background-color: #E5EEE7;
+  color: #315C4C;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.9em;
+  margin: 3px 3px 3px 0;
+}
+
+/* Profile photo */
+.about-entity img {
+  border: 3px solid #315C4C;
+}
+
+/* Profile tagline */
+.about-entity::after {
+  content: "Sustainability • Climate Adaptation • Environmental Justice";
+  display: block;
+  color: #527F99;
+  font-size: 0.9em;
+  line-height: 1.6;
+  text-align: center;
+  margin: 12px 0;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #A8BDA8;
+  order: 2;
+}
+
+/* Profile links */
+.about-links {
+  order: 3;
+}
+

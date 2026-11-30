@@ -1,5 +1,5 @@
 ---
-title: "Resume & Skills"
+title: "Resume"
 ---
 
 <iframe src="Landwehr-Kendall_Resume.pdf" width="100%" height="700px">

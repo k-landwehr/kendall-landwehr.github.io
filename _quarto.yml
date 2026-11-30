@@ -12,7 +12,7 @@ website:
       - href: projects.qmd
         text: Projects
       - href: resume.qmd
-        text: Resume
+        text: Resume & Skills
 
 format:
   html:
