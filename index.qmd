@@ -1,4 +1,33 @@
 ---
 title: "Kendall Landwehr"
+image: profile.photo.jpeg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 15em
+  links:
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/kendall-landwehr
+    - text: Email
+      href: mailto:kendall.landwehr@colostate.edu
+    - text: Github
+      href: https://github.com/k-landwehr
 ---
 
+## **About**
+
+Hello! I am an interdisciplinary Professional Science Master's student with a background in ecosystem science, sustainability, and data analysis. Through my coursework, I have become skilled at translating complex information into clear, actionable insights. I am also experienced in analyzing data, developing written reports and presentations, and communicating with diverse audiences.
+
+I bring strong organization, collaboration, and leadership developed through academic projects, student management, and community engagement. I am interested in advancing practical, accessible sustainability solutions across corporate and municipal settings, with a focus on climate adaptation, emissions reduction, and environmental justice.
+
+Outside of academics, I enjoy hiking, skiing, reading, baking, and swimming!
+
+[Additional interests:]{.underline} renewable energy, life cycle assessment, GHG accounting, corporate responsibility, circular economy, sustainable transportation, community engagement, environmental justice, climate resilience, data science, climate policy
+
+### **Education**
+
+PSM in Ecosystem Science and Sustainability \| Aug 2026 - May 2027\
+Climate Adaptation & Risk Management \| Colorado State University \| Fort Collins, CO
+
+B.S in Ecosystem Science and Sustainability \| Aug 2022 - May 2026\
+Minor in Environmental and Natural Resource Economics \| University Honors Program \| Colorado State University \| Fort Collins, CO

@@ -1,31 +1,22 @@
+
 project:
   type: website
   output-dir: docs
 
 website:
   title: "Kendall Landwehr"
-navbar:
+  navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
-      - quarto-lesson.qmd
-image: profile.photo.jpeg
-about:
-  template: trestles
-  image-shape: rounded
-  image-width: 15em
-  links:
-    - text: LinkedIn
-      href: www.linkedin.com/in/kendall-landwehr
-    - text: Email
-      href: kendall.landwehr@colostate.edu
+      - href: projects.qmd
+        text: Projects
+      - href: resume.qmd
+        text: Resume
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: morph
     css: styles.css
     toc: true
 
