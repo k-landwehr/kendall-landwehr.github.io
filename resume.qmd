@@ -1,10 +1,12 @@
 ---
-title: "Resume"
+title: "Resume & Skills"
 ---
 
 <iframe src="Landwehr-Kendall_Resume.pdf" width="100%" height="700px">
 
 </iframe>
+
+---
 
 ### Certifications
 
@@ -24,30 +26,32 @@ Sustainable Forestry Initiative- Issued Nov 2024
 
 CITI Program- Issued Feb 2025, Expires Feb 2028
 
+---
+
 ### Skills
 
-##### **Technical tools**
+**Technical tools**
 
 Life cycle assessment (LCA), GHG accounting (scope 1, 2, 3), RStudio, Microsoft Office Suite, Canva
 
-##### **Communication**
+**Communication**
 
 Technical writing, presentations, info graphics, audience adaptation, data storytelling
 
-##### **Operations and Organization**
+**Operations and Organization**
 
 Project management, process improvement, standard operating procedures (SOP) writing, attention to detail, problem solving, time management
 
-##### **Leadership**
+**Leadership**
 
 Mentorship, employee development, cross-functional management, growth mindset, adaptability
 
 ### Honors and Awards
 
-Magna Cum Laude
+**Magna Cum Laude** – Colorado State University
 
-Deans List
+**Dean's List** – Warner College of Natural Resources
 
-Honors Scholar
+**Honors Scholar** – University Honors Program
 
 ##### 

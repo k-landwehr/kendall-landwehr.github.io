@@ -8,23 +8,32 @@ I successfully completed my Honors Thesis as part of the University Honors Progr
 
 Across respondents, concern about deceptive marketing and a strong preference for brand integrity emerged. Consumers would prefer for brands to be honest about the challenges they face in their sustainability journey, rather than overstate their initiatives. Overall, the findings emphasize a need for improved consumer education on sustainability and stronger corporate transparency, highlighting the dual role of informed consumers and responsible companies in mitigating greenwashing.
 
+::: {.project-info}
 **Course:** Honors Thesis\
 **Institution:** Colorado State University\
-**Date:** Fall 2025
+**Date:** Fall 2025\
+:::
+
 
 **Read my honors thesis on Mountain Scholar:** [Click here for the full publication](https://hdl.handle.net/10217/242531)
 
+------------------------------------------------------------------------
+
 ### Integrated LCA/TEA of Conventional vs. Permeable Pavement-Stormwater Systems
 
-Completed a life-cycle assessment (LCA) and techno-economic analysis (TEA) comparing permeable pavement with conventional pavement-stormwater infrastructure. Using a 30-year life-cycle model, I evaluated greenhouse gas emissions and costs under different rainfall and infrastructure scenarios. Results showed that permeable pavement could reduce life-cycle GHG emissions by approximately 6% under baseline conditions, but had higher life-cycle costs. The analysis highlighted how local climate, stormwater infrastructure needs, and maintenance requirements can influence the sustainability of infrastructure decisions.
+I completed an integrated life-cycle assessment (LCA) and techno-economic analysis (TEA) comparing permeable pavement with conventional pavement-stormwater infrastructure. Using a 30-year life-cycle model, I evaluated greenhouse gas emissions and costs under different rainfall and infrastructure scenarios. Results showed that permeable pavement could reduce life-cycle GHG emissions by approximately 6% under baseline conditions, but had higher life-cycle costs. The analysis highlighted how local climate, stormwater infrastructure needs, and maintenance requirements can influence the sustainability of infrastructure decisions.
 
+::: {.project-info}
 **Course:** GES 441 – Analysis of Sustainable Energy Solutions\
 **Institution:** Colorado State University\
 **Date:** Spring 2026
+:::
 
 <iframe src="LCA-TEA-PermeableStormwaterSystem.pdf" width="100%" height="700px">
 
 </iframe>
+
+------------------------------------------------------------------------
 
 ### Lessons Learned from Restoration of Past Contamination Sites
 
@@ -32,13 +41,17 @@ As part of the Ecosystem Science and Sustainability capstone at CSU, I collabora
 
 Our research focused on contamination remediation, ecosystem restoration, long-term monitoring, and collaboration with Indigenous Peoples and local communities. Key findings emphasized the importance of proper soil management, habitat diversity, detailed restoration planning, and centering Indigenous Knowledges in restoration efforts. The project also highlighted the importance of community engagement, environmental education, and flexibility throughout long-term restoration processes.
 
+::: {.project-info}
 **Course:** ESS 440 – Practicing Sustainability\
 **Institution:** Colorado State University\
 **Date:** Spring 2026
+:::
 
 <iframe src="Wise-Practices-Document.pdf" width="100%" height="700px">
 
 </iframe>
+
+------------------------------------------------------------------------
 
 ### Hurricane Harvey: Disaster Recovery and Justice
 
@@ -46,13 +59,17 @@ I created an educational infographic about Hurricane Harvey, which made landfall
 
 Through an environmental justice lens, the infographic examined barriers to disaster recovery, including access to federal assistance, financial resources, and home buyout programs. It highlighted how delayed aid, economic hardship, and potential displacement can deepen existing inequalities. Overall, the project emphasized the importance of equitable disaster recovery that prioritizes historically underserved communities, addresses barriers to accessing assistance, and ensures affected residents have a meaningful voice in decisions about their communities' futures.
 
+::: {.project-info}
 **Course:** ESS 516– Climate Justice and Policy\
 **Institution:** Colorado State University\
 **Date:** Fall 2026
+:::
 
 <iframe src="Hurricane-Harvey-Recovery-Justice.pdf" width="100%" height="700px">
 
 </iframe>
+
+------------------------------------------------------------------------
 
 ### Impacts of Agriculture on Water Quality
 
@@ -60,9 +77,11 @@ I created and presented an educational flyer examining how agricultural practice
 
 The flyer also highlighted best management practices to reduce runoff and protect water resources, including crop rotation, intercropping, improved livestock management, and soil conservation techniques.
 
+::: {.project-info}
 **Course:** WR 204 – Sustainable Watersheds\
 **Institution:** Colorado State University\
 **Date:** Fall 2024
+:::
 
 <iframe src="Ag-WaterQuality-Flyer.pdf" width="100%" height="700px">
 
