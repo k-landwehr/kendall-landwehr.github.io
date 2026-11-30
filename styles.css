@@ -85,3 +85,10 @@ a:hover {
   order: 3;
 }
 
+/* Website footer */
+.nav-footer {
+  font-size: 1em;
+  padding: 6px 10px;
+  border-top: 1px solid #A8BDA8;
+}
+
